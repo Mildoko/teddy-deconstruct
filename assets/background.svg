@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="1152" viewBox="0 0 768 1152">
+  <defs>
+    <radialGradient id="room" cx="50%" cy="42%" r="72%">
+      <stop offset="0%" stop-color="#6b5540"/>
+      <stop offset="42%" stop-color="#4a3a2c"/>
+      <stop offset="100%" stop-color="#241c18"/>
+    </radialGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2b211b"/>
+      <stop offset="100%" stop-color="#171210"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffc46b" stop-opacity="0.55"/>
+      <stop offset="45%" stop-color="#ffb04a" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#ffb04a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe0a8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#ffe0a8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="768" height="1152" fill="url(#room)"/>
+
+  <!-- 天窗光柱 -->
+  <path d="M300 0 L470 0 L600 620 L180 620 Z" fill="url(#beam)"/>
+
+  <!-- 展台光晕 -->
+  <ellipse cx="384" cy="590" rx="330" ry="300" fill="url(#halo)"/>
+
+  <!-- 拱形壁龛 -->
+  <path d="M212 640 L212 300 A172 172 0 0 1 556 300 L556 640 Z" fill="#1b1512" opacity="0.72"/>
+  <path d="M212 640 L212 300 A172 172 0 0 1 556 300 L556 640" fill="none" stroke="#8a6a44" stroke-opacity="0.35" stroke-width="3"/>
+
+  <!-- 地面 -->
+  <rect y="640" width="768" height="512" fill="url(#floor)"/>
+  <ellipse cx="384" cy="652" rx="250" ry="26" fill="#000" opacity="0.4"/>
+
+  <!-- 展台基座 -->
+  <rect x="270" y="628" width="228" height="18" rx="5" fill="#3a2c22"/>
+  <rect x="270" y="628" width="228" height="5" rx="2.5" fill="#6b5238" opacity="0.8"/>
+
+  <!-- 浮尘 -->
+  <g fill="#ffd9a0" opacity="0.5">
+    <circle cx="300" cy="250" r="2"/><circle cx="470" cy="210" r="1.6"/>
+    <circle cx="410" cy="330" r="1.4"/><circle cx="350" cy="410" r="1.8"/>
+    <circle cx="500" cy="360" r="1.5"/><circle cx="270" cy="380" r="1.3"/>
+    <circle cx="440" cy="480" r="1.6"/><circle cx="330" cy="520" r="1.2"/>
+  </g>
+
+  <!-- 暗角 -->
+  <rect width="768" height="1152" fill="none"/>
+  <radialGradient id="vig" cx="50%" cy="50%" r="72%">
+    <stop offset="55%" stop-color="#000" stop-opacity="0"/>
+    <stop offset="100%" stop-color="#000" stop-opacity="0.62"/>
+  </radialGradient>
+  <rect width="768" height="1152" fill="url(#vig)"/>
+
+  <!-- 底部为 HUD 留出的暗带 -->
+  <rect y="980" width="768" height="172" fill="#0d0a08" opacity="0.55"/>
+</svg>

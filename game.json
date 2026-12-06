@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "template": "voxel",
+  "title": "泰迪解构 · Teddy Deconstruct",
+  "runtime": [
+    "three"
+  ],
+  "slots": {
+    "background": {
+      "file": "assets/background.svg",
+      "label": "展厅背景",
+      "size": [
+        768,
+        1152
+      ],
+      "transparent": false
+    }
+  },
+  "rules": {
+    "maxCharges": 4,
+    "regenSeconds": 1.15,
+    "voxelSize": 0.46,
+    "autoSpin": 0.55,
+    "seed": 7,
+    "palette": {
+      "chestnut": "#a9663c",
+      "honey": "#e2a44e",
+      "moss": "#7d9b62",
+      "berry": "#b85c5c",
+      "cream": "#e8dcc0",
+      "glow": "#ffb765"
+    },
+    "collapseAt": 0.22
+  },
+  "style": "surreal minimal, frosted glass instruments, warm amber museum lighting, soft shadows, muted felt textures"
+}

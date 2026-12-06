@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "assets": {
+    "background": {
+      "slot": "background",
+      "file": "assets/background.svg",
+      "source": "edited",
+      "appliedAt": "2026-12-06T00:27:49.226Z",
+      "license": "Changed inside this project (by hand or by the agent) after it was recorded; its terms follow the project and whatever it was based on.",
+      "sha256": "72e8f0331b108515082b926ff7ec6be8ef38cd3489d9c1bfd645858feeecd686",
+      "basedOn": {
+        "source": "template",
+        "file": "assets/background.svg",
+        "license": "MIT (bundled template art, original to dsh-game-studio)"
+      }
+    }
+  }
+}
